@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Great+Vibes&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-cursive: "Great Vibes", cursive;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-sleek-bg: #FCF7F2;
+  --color-sleek-text: #4A3F3F;
+  --color-sleek-primary: #6D4C4C;
+  --color-sleek-muted: #A68A8A;
+  --color-sleek-accent: #D19A9A;
+  --color-sleek-border: #F0E6E1;
+  --color-sleek-box: #F5E6E0;
+  --color-sleek-secondary: #E5D1D1;
+
+  --color-champagne: #FCF7F2;
+  --color-alabaster: #fdfaf7;
+  
+  --color-rose-50: #FCF7F2;
+  --color-rose-100: #F0E6E1;
+  --color-rose-200: #E5D1D1;
+  --color-rose-300: #D19A9A;
+  --color-rose-400: #c18484;
+  --color-rose-500: #6D4C4C;
+  --color-rose-600: #5c3e3e;
+  --color-rose-700: #4A3F3F;
+  --color-rose-800: #3b3232;
+  --color-rose-900: #2d2626;
+  --color-rose-950: #1f1a1a;
+}
+
+/* Base style enhancements */
+body {
+  background-color: var(--color-sleek-bg);
+  color: var(--color-sleek-text);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-sleek-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-sleek-border);
+  border-radius: 9px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-sleek-accent);
+}
+
+/* Keyframes for soft floating animations */
+@keyframes floatUp {
+  0% {
+    transform: translateY(110vh) translateX(0) scale(0.6) rotate(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.6;
+  }
+  90% {
+    opacity: 0.2;
+  }
+  100% {
+    transform: translateY(-10vh) translateX(var(--float-offset, 20px)) scale(1.2) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.animate-float-heart {
+  animation: floatUp var(--float-duration, 15s) linear infinite;
+  animation-delay: var(--float-delay, 0s);
+}
+
+/* Dreamy glowing cursor */
+.heart-glow {
+  box-shadow: 0 0 25px rgba(242, 123, 149, 0.35);
+}
+

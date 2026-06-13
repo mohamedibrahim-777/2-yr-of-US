@@ -1,0 +1,6 @@
+{
+  "name": "Two Years of Us",
+  "description": "An interactive digital love archive celebrating our beautiful 2-year anniversary, featuring a memory gallery, love counter, quiz, and custom-written captions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
